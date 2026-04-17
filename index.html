@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ouk Chatrang Technical Documentation</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav id="navbar" aria-label="Technical Documentation Navigation">
+      <header>Ouk Chatrang Rulebook</header>
+      <a class="nav-link" href="#Why_This_Game">Why This Game</a>
+      <a class="nav-link" href="#Overview">Overview</a>
+      <a class="nav-link" href="#What_You_Need">What You Need</a>
+      <a class="nav-link" href="#Setup">Setup</a>
+      <a class="nav-link" href="#How_to_Play">How to Play</a>
+      <a class="nav-link" href="#Scoring_and_Winning">Scoring and Winning</a>
+      <a class="nav-link" href="#Common_Mistakes_and_Tips">Common Mistakes and Tips</a>
+      <a class="nav-link" href="#FAQ_and_Edge_Cases">FAQ and Edge Cases</a>
+      <a class="nav-link" href="#Example_Opening_Sequence">Example Opening Sequence</a>
+    </nav>
+
+    <main id="main-doc">
+      <section class="main-section" id="Why_This_Game">
+        <header>Why This Game</header>
+        <div class="intro-card">
+          <p>
+            I chose <strong>Ouk Chatrang</strong> because, as a Cambodian, I
+            wanted my project to focus on a traditional Cambodian board game
+            instead of using a more common Western example. I also wanted to
+            help highlight Ouk Chatrang as one of the famous traditional games
+            in Cambodia and show that it is an important part of Cambodian
+            culture and history. I discovered it while learning more about
+            traditional strategy games, and I was immediately interested in how
+            it feels similar to chess while still having its own unique style
+            and rules. What makes it especially interesting is that the pieces
+            do not all move like modern chess pieces, so players must think
+            carefully and cannot depend only on habits from other games. It has
+            been played in Cambodia for centuries, which makes it feel even more
+            meaningful for me to study and present in this project. I would
+            recommend this game to students, strategy lovers, and anyone who
+            wants to learn a board game that feels cultural, thoughtful, and
+            different from the usual choices. I would also recommend it to
+            beginners who want a serious game without needing a large set of
+            complicated materials. Writing this documentation page gave me a
+            chance not only to explain the rules clearly, but also to share and
+            promote a game that represents part of my Cambodian identity.
+          </p>
+        </div>
+      </section>
+
+      <section class="main-section" id="Overview">
+        <header>Overview</header>
+
+        <figure class="game-figure">
+          <img
+            src="https://cf.geekdo-images.com/Z3qK43Hzo9_SEWjgfUAiCA__imagepage@2x/img/p9Aap-dpQKYsTwItl6UIBQYe0j4=/fit-in/1800x1200/filters:strip_icc()/pic456329.jpg"
+            alt="Ouk Chatrang Cambodian chess board and pieces"
+          />
+          <figcaption>
+            Ouk Chatrang board and pieces.
+          </figcaption>
+        </figure>
+
+        <p>
+          Ouk Chatrang is a Cambodian strategy board game from the chess
+          family. Two players compete on an <code>8 × 8 board</code> and try to
+          trap the opposing king using careful movement, timing, and position.
+        </p>
+        <p>
+          Even though the game may look similar to chess, several pieces move
+          differently. The queen is much weaker than a modern chess queen, the
+          bishop has a unique movement pattern, and pawns begin on the
+          <code>third rank</code> instead of the second.
+        </p>
+        <p>
+          The main goal is simple:
+          <code>checkmate the opponent's king</code>. Because the game has clear
+          rules, setup, and turn structure, it works well as a technical
+          documentation project.
+        </p>
+      </section>
+
+      <section class="main-section" id="What_You_Need">
+        <header>What You Need</header>
+        <p>
+          Ouk Chatrang does not require many materials, which makes it easier to
+          set up than many modern boxed board games.
+        </p>
+
+        <div class="note-box">
+          <p>
+            <strong>Helpful note:</strong> If you do not own a traditional
+            Cambodian set, you can still practice with any board that has
+            <code>64 squares</code> and clearly marked pieces.
+          </p>
+        </div>
+
+        <ul>
+          <li>1 board with 8 rows and 8 columns</li>
+          <li>2 players</li>
+          <li>16 pieces for each player</li>
+          <li>1 king and 1 queen per side</li>
+          <li>2 bishops, 2 knights, and 2 rooks per side</li>
+          <li>8 pawns per side</li>
+          <li>A flat table or playing surface</li>
+          <li>Enough lighting so both players can see the board clearly</li>
+        </ul>
+
+        <p>
+          Since this is a chess-style game, there are no dice, no extra cards,
+          and no score sheet needed for normal play.
+        </p>
+      </section>
+
+      <section class="main-section" id="Setup">
+        <header>Setup</header>
+        <p>
+          The setup is similar to chess in some ways, but there are important
+          differences that players should check before starting.
+        </p>
+
+        <ol>
+          <li>Place the board between the two players.</li>
+          <li>Each player takes 16 pieces of one side or color.</li>
+          <li>
+            Arrange the back row in this order from your own left to right:
+            <code>rook, knight, bishop, king, queen, bishop, knight, rook</code>.
+          </li>
+          <li>
+            Place all 8 pawns on the <code>third rank</code> from your side,
+            leaving one empty row between the pawns and the back row.
+          </li>
+          <li>
+            Check that both players are mirrored correctly from their own side
+            of the board.
+          </li>
+          <li>Decide who plays first, and then begin.</li>
+        </ol>
+
+        <p>
+          One easy way to remember the layout is that the king begins on the
+          player's own left side, which is different from the arrangement many
+          people expect from modern chess.
+        </p>
+        <p>
+          Before the first move, both players should quickly confirm that the
+          pawns are not placed on the second rank. That small detail changes the
+          opening strategy right away.
+        </p>
+      </section>
+
+      <section class="main-section" id="How_to_Play">
+        <header>How to Play</header>
+        <p>
+          Players take turns moving one piece at a time. A move is legal only if
+          the piece follows its movement rule and does not leave that player's
+          king in danger.
+        </p>
+
+        <div class="callout-grid">
+          <article class="callout-card">
+            <h3>King (Khon)</h3>
+            <p>The king moves one square in any direction.</p>
+            <p><code>1 square in any direction</code></p>
+          </article>
+
+          <article class="callout-card">
+            <h3>Queen (Neang)</h3>
+            <p>
+              The queen is much weaker than in modern chess and moves only one
+              square diagonally.
+            </p>
+            <p><code>1 diagonal step</code></p>
+          </article>
+
+          <article class="callout-card">
+            <h3>Bishop (Koul)</h3>
+            <p>
+              The bishop moves one square diagonally or one square straight
+              forward.
+            </p>
+            <p><code>1 diagonal or 1 forward</code></p>
+          </article>
+
+          <article class="callout-card">
+            <h3>Knight (Ses)</h3>
+            <p>
+              The knight moves in an L-shape and can jump over other pieces.
+            </p>
+            <p><code>L-shape move</code></p>
+          </article>
+
+          <article class="callout-card">
+            <h3>Rook (Touk)</h3>
+            <p>
+              The rook moves any number of open squares horizontally or
+              vertically.
+            </p>
+            <p><code>straight lines only</code></p>
+          </article>
+
+          <article class="callout-card">
+            <h3>Pawn (Trey)</h3>
+            <p>
+              The pawn moves one square forward and captures one square
+              diagonally forward. It does not have a two-square first move.
+            </p>
+            <p><code>1 forward, capture diagonally</code></p>
+          </article>
+        </div>
+
+        <p>
+          Ouk Chatrang also includes special opening options. On its first move,
+          the king may make a knight-like jump if allowed by the rules being
+          used, and the queen may make a one-time
+          <code>two-square forward jump</code> on its first move.
+        </p>
+        <p>
+          When a pawn reaches its promotion rank, it becomes a promoted piece
+          and then moves like the queen in this game, which means one square
+          diagonally.
+        </p>
+        <p>
+          A player captures by moving onto an enemy piece's square with a legal
+          move. Most pieces cannot move through blocking pieces, but the knight
+          can jump over them.
+        </p>
+      </section>
+
+      <section class="main-section" id="Scoring_and_Winning">
+        <header>Scoring and Winning</header>
+        <p>
+          Ouk Chatrang does not use point scoring like many modern strategy
+          games. Instead, the result is decided by king safety and position.
+        </p>
+        <p>
+          You win by delivering <code>checkmate</code>, which means the opposing
+          king is under attack and has no legal move that escapes danger.
+        </p>
+        <p>
+          If a player has no legal move but the king is not in check, the game
+          ends in <code>stalemate</code>, which is treated as a draw.
+        </p>
+        <p>
+          The easiest way to remember the ending is:
+          <code>checkmate wins, stalemate draws</code>.
+        </p>
+      </section>
+
+      <section class="main-section" id="Common_Mistakes_and_Tips">
+        <header>Common Mistakes and Tips</header>
+        <p>
+          New players often make mistakes because they assume Ouk Chatrang works
+          exactly like modern chess. These practical tips help avoid that.
+        </p>
+
+        <ul>
+          <li>
+            <strong>Do not overuse the queen.</strong> It is much weaker than a
+            regular chess queen, so it should not be treated as the main
+            attacking piece.
+          </li>
+          <li>
+            <strong>Remember the pawn setup.</strong> Because pawns begin on the
+            third rank and have no double-step move, the opening feels tighter
+            and slower.
+          </li>
+          <li>
+            <strong>Use knights actively.</strong> Knights are very useful
+            because they jump and reach important squares quickly.
+          </li>
+          <li>
+            <strong>Protect your king early.</strong> One careless move can
+            expose the king because several pieces move in shorter patterns.
+          </li>
+          <li>
+            <strong>Think ahead about promotion.</strong> A promoted pawn is not
+            extremely powerful, but it can still matter a lot in the endgame.
+          </li>
+        </ul>
+
+        <p>
+          A good beginner habit is to stop before every move and ask, “What
+          becomes weak if I move this piece?” That question prevents many simple
+          mistakes.
+        </p>
+      </section>
+
+      <section class="main-section" id="FAQ_and_Edge_Cases">
+        <header>FAQ and Edge Cases</header>
+        <p>
+          These are some common questions that may appear during a first game.
+        </p>
+
+        <div class="faq-item">
+          <p>
+            <strong>Question 1:</strong> Can a pawn move two squares on its
+            first move?
+          </p>
+          <p>
+            <strong>Answer:</strong> No. A pawn moves only one square forward,
+            even on its first move.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <p>
+            <strong>Question 2:</strong> Does the queen move like a modern chess
+            queen?
+          </p>
+          <p>
+            <strong>Answer:</strong> No. In Ouk Chatrang, the queen moves only
+            one square diagonally.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <p>
+            <strong>Question 3:</strong> Can the king use its special jump while
+            in check?
+          </p>
+          <p>
+            <strong>Answer:</strong> No. The special king jump cannot be used
+            while the king is already in check.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <p><strong>Question 4:</strong> When does a pawn promote?</p>
+          <p>
+            <strong>Answer:</strong> A pawn promotes when it reaches the proper
+            promotion rank used in the ruleset being played.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <p>
+            <strong>Question 5:</strong> What happens if a player cannot move,
+            but the king is not in check?
+          </p>
+          <p>
+            <strong>Answer:</strong> That is stalemate, and the result is a
+            draw.
+          </p>
+        </div>
+      </section>
+
+      <section class="main-section" id="Example_Opening_Sequence">
+        <header>Example Opening Sequence</header>
+        <p>
+          Imagine that you are starting your first game and want a safe plan.
+          One simple opening idea is to move a pawn to create space, then
+          develop a knight toward the center, and only after that think about a
+          special opening move for the king or queen.
+        </p>
+        <p>
+          This works because Ouk Chatrang is usually slower and more positional
+          than modern chess. Rushing forward without support often creates
+          weaknesses instead of a strong attack.
+        </p>
+        <p>
+          A useful reminder for beginners is
+          <code>develop first, protect second, attack third</code>.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>
